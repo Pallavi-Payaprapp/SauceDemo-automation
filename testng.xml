@@ -1,0 +1,9 @@
+<suite name="Suite">
+<test thread-count="5" name="Test1">
+<classes>
+<class name="com.saucedemo_automation.Test.test"/>
+</classes>
+</test>
+<!--  Test1  -->
+</suite>
+<!--  Suite  -->

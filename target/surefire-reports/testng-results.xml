@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-08T13:20:55 IST" name="Suite" finished-at="2025-09-08T13:21:35 IST" duration-ms="39611">
+    <groups>
+    </groups>
+    <test started-at="2025-09-08T13:20:55 IST" name="Test1" finished-at="2025-09-08T13:21:35 IST" duration-ms="39611">
+      <class name="com.saucedemo_automation.Test.test">
+        <test-method is-config="true" signature="setupreport()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:20:55 IST" name="setupreport" finished-at="2025-09-08T13:20:55 IST" duration-ms="273" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupreport -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:20:55 IST" name="setup" finished-at="2025-09-08T13:20:59 IST" duration-ms="3811" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:20:59 IST" name="init" finished-at="2025-09-08T13:20:59 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="completePurchaseFlowAndLogout()[pri:1, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:20:59 IST" name="completePurchaseFlowAndLogout" finished-at="2025-09-08T13:21:04 IST" duration-ms="4541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completePurchaseFlowAndLogout -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:04 IST" name="teardown" finished-at="2025-09-08T13:21:04 IST" duration-ms="459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:04 IST" name="setup" finished-at="2025-09-08T13:21:06 IST" duration-ms="1988" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:06 IST" name="init" finished-at="2025-09-08T13:21:06 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="verifyMultipleProductsPurchase()[pri:2, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:06 IST" name="verifyMultipleProductsPurchase" finished-at="2025-09-08T13:21:11 IST" duration-ms="4613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMultipleProductsPurchase -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:11 IST" name="teardown" finished-at="2025-09-08T13:21:11 IST" duration-ms="478" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:11 IST" name="setup" finished-at="2025-09-08T13:21:13 IST" duration-ms="1842" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:13 IST" name="init" finished-at="2025-09-08T13:21:13 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="verifyContinueShoppingFlow()[pri:3, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:13 IST" name="verifyContinueShoppingFlow" finished-at="2025-09-08T13:21:18 IST" duration-ms="4722" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContinueShoppingFlow -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:18 IST" name="teardown" finished-at="2025-09-08T13:21:18 IST" duration-ms="413" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:18 IST" name="setup" finished-at="2025-09-08T13:21:20 IST" duration-ms="1997" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:20 IST" name="init" finished-at="2025-09-08T13:21:20 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="verifyCartPersistenceAfterLogoutLogin()[pri:4, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:20 IST" name="verifyCartPersistenceAfterLogoutLogin" finished-at="2025-09-08T13:21:28 IST" duration-ms="7313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartPersistenceAfterLogoutLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:28 IST" name="teardown" finished-at="2025-09-08T13:21:28 IST" duration-ms="511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:28 IST" name="setup" finished-at="2025-09-08T13:21:30 IST" duration-ms="1773" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:30 IST" name="init" finished-at="2025-09-08T13:21:30 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="tc_063_removeProductDuringCheckout()[pri:5, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:30 IST" name="tc_063_removeProductDuringCheckout" finished-at="2025-09-08T13:21:35 IST" duration-ms="4579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc_063_removeProductDuringCheckout -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:35 IST" name="teardown" finished-at="2025-09-08T13:21:35 IST" duration-ms="487" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="flushreport()[pri:0, instance:com.saucedemo_automation.Test.test@6069db50]" started-at="2025-09-08T13:21:35 IST" name="flushreport" finished-at="2025-09-08T13:21:36 IST" duration-ms="598" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushreport -->
+      </class> <!-- com.saucedemo_automation.Test.test -->
+    </test> <!-- Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>

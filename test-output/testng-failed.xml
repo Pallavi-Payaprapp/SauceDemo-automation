@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <test thread-count="5" name="Test1(failed)">
+    <classes>
+      <class name="com.saucedemo_automation.Test.test">
+        <methods>
+          <include name="setup"/>
+          <include name="init"/>
+          <include name="teardown"/>
+          <include name="setupreport"/>
+          <include name="flushreport"/>
+          <include name="completePurchaseFlowAndLogout"/>
+        </methods>
+      </class> <!-- com.saucedemo_automation.Test.test -->
+    </classes>
+  </test> <!-- Test1(failed) -->
+</suite> <!-- Failed suite [Suite] -->

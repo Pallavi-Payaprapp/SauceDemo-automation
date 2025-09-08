@@ -1,0 +1,4 @@
+Hooks\Hook.class
+stepDefinitions\EndToEndSteps.class
+com\saucedemo_automation\Test\test.class
+runner\TestRunner.class

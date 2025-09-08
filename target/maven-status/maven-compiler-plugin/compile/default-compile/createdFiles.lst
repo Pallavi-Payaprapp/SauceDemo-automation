@@ -1,0 +1,10 @@
+com\saucedemo_automation\base\BaseTest.class
+com\saucedemo_automation\pages\CartPage.class
+com\saucedemo_automation\pages\LoginPage.class
+com\saucedemo_automation\pages\CheckoutPage.class
+com\saucedemo_automation\utilities\Screenshot.class
+com\saucedemo_automation\utilities\ExtentManager.class
+com\saucedemo_automation\pages\CheckoutOverviewPage.class
+com\saucedemo_automation\pages\ProductsPage.class
+com\saucedemo_automation\pages\CheckoutCompletePage.class
+com\saucedemo_automation\utilities\ExcelUtiles.class

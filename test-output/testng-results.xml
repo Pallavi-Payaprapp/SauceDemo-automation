@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="4" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-08T14:09:31 IST" name="Suite" finished-at="2025-09-08T14:10:56 IST" duration-ms="84831">
+    <groups>
+    </groups>
+    <test started-at="2025-09-08T14:09:31 IST" name="Test1" finished-at="2025-09-08T14:10:56 IST" duration-ms="84831">
+      <class name="com.saucedemo_automation.Test.test">
+        <test-method is-config="true" signature="setupreport()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:09:31 IST" name="setupreport" finished-at="2025-09-08T14:09:31 IST" duration-ms="358" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupreport -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:09:31 IST" name="setup" finished-at="2025-09-08T14:09:35 IST" duration-ms="4026" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:09:35 IST" name="init" finished-at="2025-09-08T14:09:35 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="completePurchaseFlowAndLogout()[pri:1, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:09:35 IST" name="completePurchaseFlowAndLogout" finished-at="2025-09-08T14:09:42 IST" duration-ms="6674" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Backpack not found in cart. expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Backpack not found in cart. expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.saucedemo_automation.Test.test.completePurchaseFlowAndLogout(test.java:52)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completePurchaseFlowAndLogout -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:09:42 IST" name="teardown" finished-at="2025-09-08T14:09:42 IST" duration-ms="304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:09:42 IST" name="setup" finished-at="2025-09-08T14:09:44 IST" duration-ms="1773" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:09:44 IST" name="init" finished-at="2025-09-08T14:09:44 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="verifyMultipleProductsPurchase()[pri:2, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:09:44 IST" name="verifyMultipleProductsPurchase" finished-at="2025-09-08T14:10:00 IST" duration-ms="15603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMultipleProductsPurchase -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:00 IST" name="teardown" finished-at="2025-09-08T14:10:00 IST" duration-ms="369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:00 IST" name="setup" finished-at="2025-09-08T14:10:02 IST" duration-ms="2047" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyContinueShoppingFlow()[pri:3, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:02 IST" name="verifyContinueShoppingFlow" finished-at="2025-09-08T14:10:21 IST" duration-ms="18631" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyContinueShoppingFlow -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:02 IST" name="init" finished-at="2025-09-08T14:10:02 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:21 IST" name="teardown" finished-at="2025-09-08T14:10:21 IST" duration-ms="377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:21 IST" name="setup" finished-at="2025-09-08T14:10:23 IST" duration-ms="2010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:23 IST" name="init" finished-at="2025-09-08T14:10:23 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="verifyCartPersistenceAfterLogoutLogin()[pri:4, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:23 IST" name="verifyCartPersistenceAfterLogoutLogin" finished-at="2025-09-08T14:10:42 IST" duration-ms="19115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartPersistenceAfterLogoutLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:42 IST" name="teardown" finished-at="2025-09-08T14:10:43 IST" duration-ms="334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:43 IST" name="setup" finished-at="2025-09-08T14:10:44 IST" duration-ms="1902" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="tc_063_removeProductDuringCheckout()[pri:5, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:44 IST" name="tc_063_removeProductDuringCheckout" finished-at="2025-09-08T14:10:56 IST" duration-ms="11317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc_063_removeProductDuringCheckout -->
+        <test-method is-config="true" signature="init()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:44 IST" name="init" finished-at="2025-09-08T14:10:44 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:56 IST" name="teardown" finished-at="2025-09-08T14:10:56 IST" duration-ms="268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="flushreport()[pri:0, instance:com.saucedemo_automation.Test.test@302552ec]" started-at="2025-09-08T14:10:56 IST" name="flushreport" finished-at="2025-09-08T14:10:56 IST" duration-ms="268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushreport -->
+      </class> <!-- com.saucedemo_automation.Test.test -->
+    </test> <!-- Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>
